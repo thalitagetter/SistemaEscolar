@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aprova mais | Tutoria</title>
+
+    <link rel="stylesheet" href="tutoria.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <nav class="nav">
+
+            <a href="materiais.html" class="nav-link">
+                MATERIAIS
+            </a>
+
+            <a href="aulas-gravadas.html" class="nav-link">
+                AULAS GRAVADAS
+            </a>
+
+            <a href="inicio.html" class="logo">
+                <span>Aprova mais</span>
+                <strong>Aqui está a SUA aprovação!</strong>
+            </a>
+
+            <a href="extensivo-2026.html" class="nav-link">
+                EXTENSIVO 2026
+            </a>
+
+            <a href="tutoria.html" class="nav-link ativo">
+                TUTORIA
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="tutoria">
+
+            <div class="titulo">
+
+                <span>ACOMPANHAMENTO INDIVIDUAL</span>
+
+                <h1>
+                    Agende sua Tutoria
+                </h1>
+
+                <p>
+                    Escolha um professor para conversar sobre sua rotina,
+                    planejamento e preparação para os vestibulares.
+                </p>
+
+            </div>
+
+
+            <section class="professores">
+
+                <div class="professor-titulo">
+
+                    <span>PROFESSORES</span>
+
+                    <h2>
+                        Escolha seu tutor
+                    </h2>
+
+                    <p>
+                        Selecione um dos professores abaixo para visualizar
+                        os dias e horários disponíveis.
+                    </p>
+
+                </div>
+
+
+                <div class="botoes-professores">
+
+                    <button type="button" class="professor-btn" data-professor="Diego">
+                        <span>PROF.</span>
+                        <strong>Diego</strong>
+                    </button>
+
+                    <button type="button" class="professor-btn" data-professor="Yeso">
+                        <span>PROF.</span>
+                        <strong>Yeso</strong>
+                    </button>
+
+                    <button type="button" class="professor-btn" data-professor="Rodrigo">
+                        <span>PROF.</span>
+                        <strong>Rodrigo</strong>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <section class="horarios" id="horarios">
+
+                <div class="horarios-titulo">
+
+                    <span id="professorSelecionado">
+                        SELECIONE UM PROFESSOR
+                    </span>
+
+                    <h2>
+                        Dias e horários disponíveis
+                    </h2>
+
+                    <p>
+                        Escolha um horário disponível para realizar sua
+                        tutoria.
+                    </p>
+
+                </div>
+
+
+                <div class="lista-horarios" id="listaHorarios">
+
+                    <div class="mensagem-inicial">
+                        <p>
+                            Selecione um professor acima para visualizar
+                            os horários disponíveis.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <button type="button" class="confirmar-btn" id="confirmarBtn" disabled>
+                    Confirmar tutoria
+                </button>
+
+
+                <div class="mensagem-agendamento" id="mensagemAgendamento" role="alert"></div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <script src="tutoria.js"></script>
+
+</body>
+
+</html>

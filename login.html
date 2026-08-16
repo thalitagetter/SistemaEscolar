@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Escolar | Login</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <main class="login">
+        <!-- esquerda -->
+        <section class="login-img">
+            <img src="imagens/imagemLoginLama.png" alt="Ambiente escolar">
+
+            <div class="portal">
+                <h1>Portal Escolar</h1>
+                <p>
+                    Seu ambiente acadêmico em um só lugar.
+                </p>
+            </div>
+        </section>
+
+        <!-- direita -->
+        <section class="login-form">
+
+            <div class="form">
+
+                <div class="logo">
+                    <span>Aprova mais</span>
+                    <strong>Aqui está a SUA aprovação!</strong>
+                </div>
+
+                <div class="bem-vindo">
+                    <h2>Bem-vindo!</h2>
+                    <p>Entre com seus dados para acessar o portal.</p>
+                </div>
+
+                <form id="loginFormulario">
+
+                    <div class="input">
+                        <label for="matricula">Número de matrícula</label>
+
+                        <input type="text" id="matricula" name="matricula" placeholder="Ex.: 01021234" maxlength="8"
+                            autocomplete="username">
+
+                        <span class="error-message" id="matriculaError"></span>
+                    </div>
+
+                    <div class="input">
+                        <label for="senha">Senha</label>
+
+                        <input type="password" id="senha" name="senha" placeholder="Ex.: POSI1234" maxlength="8"
+                            autocomplete="current-password">
+
+                        <span class="error-message" id="senhaError"></span>
+                    </div>
+
+                    <button type="submit" id="loginButton">
+                        Entrar
+                    </button>
+
+                    <div class="login-message" id="loginMessage" role="alert"></div>
+
+                </form>
+
+               
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>
